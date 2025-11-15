@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>地理クイズアプリ</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <span class="category">地理</span>
+            <div class="hearts">
+                <span class="heart">❤️</span>
+                <span class="heart">❤️</span>
+                <span class="heart">❤️</span>
+            </div>
+        </header>
+
+        <div class="info-bar">
+            <span class="score">🏆 スコア: <span id="score-value">0</span></span>
+            <span class="question-number">問題 <span id="current-question">1</span>/<span id="total-questions">15</span></span>
+        </div>
+
+        <main>
+            <h1 id="question-text"></h1>
+
+            <div class="options-container" id="options-container">
+                </div>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
